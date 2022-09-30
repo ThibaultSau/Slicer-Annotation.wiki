@@ -27,5 +27,3 @@ selectionner la brosse
 ![](images/image_seg/brush.png)
 
 # Informations utiles 
-
-<img src="images/images_seg/brush.png" width="400">
