@@ -1,4 +1,4 @@
-# Annotation EURAD 
+# Description 
 
 Ce script permet d'automatiser l'annotation de bases médicales avec [3dSlicer](https://www.slicer.org/) en ajoutant un outil pour lire et exporter les images, segmentations et informations d'un.e patient.e.
 
@@ -14,11 +14,7 @@ Edit > Application Settings > General > Application startup screen
 ![](images/images_install/slicer-settings-circle.png)
 
 Le contenu du fichier à cette destination doit être remplacé par celui du fichier slicerrc fourni.
-Pour faire cela il faut d'abord copier le contenu du fichier slicerrc.py (clic droit > ouvrir avec notepad > CTRL+A> CRTL+C).
-Ensuite deux options :
-- cliquer sur l'icone de dossier à coté du chemin du dossier (petit cerlce rouge dans l'image), cela ouvrira le fichier puis ensuite faire CTRL+A> CTRL+V pour coller le contenu dans le fichier.
-- si ça ne marche pas (cliquer sur l'icône de dossier n'ouvre pas de fichier) alors il faut aller chercher le fichier à l'endroit indiqué, l'ouvrir (clic droit > ouvrir avec notepad) puis faire CTRL+A> CTRL+V pour coller le contenu dans le fichier. ![](images/images_install/hidden-item-circle.png)
-
+Pour faire cela, copier le fichier slicerrc.py du dépôt dans le dossier indiqué et le renommer .slicerrc.py (supprimer l'ancien fichier si nécessaire). 
 Voila l'outil est installé, maintenant à chaque démarrage de slicer le script sera lancé, pour ne plus avoir l'outil chargé il suffit de supprimer le contenu du fichier .slicerrc.py.
 
 ## Utilisation de l'outil
