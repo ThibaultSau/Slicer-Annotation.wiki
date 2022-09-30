@@ -32,7 +32,7 @@ Voici la description des différentes parties :
 1. Le nom de la personne qiu fait les segmentations
 1. Donne différentes informations sur le patient, la taille et le coté des lésions présentes, liste les différentes séquences...
 1. Historique des actions efféctuées
-1. Informations sur tout les patients.
+1. Liste de travail.
 
 
 
